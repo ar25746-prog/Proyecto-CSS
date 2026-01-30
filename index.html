@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokecalvos.es</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="logo">
+            <img src="imgs/img logo.png" alt="Logo" width="300">
+        </div>
+        <nav class="enlaces">
+            <a href="#galeria">IMÁGENES</a>
+            <a href="#pokedex">TABLA</a>
+            <a href="#info">INFORMACIÓN</a>
+        </nav>
+        <form>
+            <label>Usuario: <input type="text"></label>
+            <label>Contraseña: <input type="password"></label>
+            <button type="submit">Entrar</button>
+        </form>
+    </header>
+
+    <main>
+        <section id="galeria">
+            <h2>Galeria de Pokemon</h2>
+            <div class="grid-imagenes">
+                <figure>
+                    <img src="imgs/img5.png" alt="Pikachu">
+                    <b>Pikachu</b>
+                </figure>
+                <figure>
+                    <img src="imgs/squirtle.png" alt="Squirtle">
+                    <b>Squirtle</b>
+                </figure>
+                <figure>
+                    <img src="imgs/hawlucha.png" alt="Hawlucha">
+                    <b>Hawlucha</b>
+                </figure>
+                <figure>
+                    <img src="imgs/lucario.png" alt="Lucario">
+                    <b>Lucario</b>
+                </figure>
+                <figure>
+                    <img src="imgs/gengar.png" alt="Gengar">
+                    <b>Gengar</b>
+                </figure>
+                <figure>
+                    <img src="imgs/gardevoir2.png" alt="Gardevoir">
+                    <b>Gardevoir</b>
+                </figure>
+                <figure>
+                    <img src="imgs/charizard.png" alt="Charizard">
+                    <b>Charizard</b>
+                </figure>
+                <figure>
+                    <img src="imgs/dragonite.png" alt="Dragonite">
+                    <b>Dragonite</b>
+                </figure>
+                <figure>
+                    <img src="imgs/greninja.png" alt="Greninja">
+                    <b>Greninja</b>
+                </figure>
+                <figure>
+                    <img src="imgs/moltres.png" alt="Moltres">
+                    <b>Moltres</b>
+                </figure>
+                <figure>
+                    <img src="imgs/mewtwo.png" alt="Mewtwo">
+                    <b>Mewtwo</b>
+                </figure>
+                <figure>
+                    <img src="imgs/venusaur.png" alt="Venusaur">
+                    <b>Venusaur</b>
+                </figure>
+                <figure>
+                    <img src="imgs/incineroar.png" alt="Incineroar">
+                    <b>Incineroar</b>
+                </figure>
+                </div>
+        </section>
+        <section id="pokedex">
+            <h2>Tabla de Pokémon</h2>
+            <div class="scroll-tabla">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Tipo</th>
+                            <th>Habilidad</th>
+                            <th>Altura</th>
+                            <th>Peso</th>
+                            <th>Foto</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Venusaur</td>
+                            <td>Planta</td>
+                            <td>Espesura</td>
+                            <td>0.7 m</td>
+                            <td>6.9 kg</td>
+                            <td><img src="imgs/venusaur.png" width="150" alt="Venusaur"></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td>Pikachu</td>
+                            <td>Eléctrico</td>
+                            <td>Impactrueno</td>
+                            <td>0.6 m</td>
+                            <td>3.4 kg</td>
+                            <td><img src="imgs/img5.png" width="150" alt="Pikachu"></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td>Hawlucha</td>
+                            <td>Lucha y Volador</td>
+                            <td>Respiro</td>
+                            <td>1 m</td>
+                            <td>5.6 m</td>
+                            <td><img src="imgs/hawlucha.png" alt="Hawlucha" width="150"></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td>Incineroar</td>
+                            <td>Fuego y Siniestro</td>
+                            <td>Lanzallamas</td>
+                            <td>3.2 m</td>
+                            <td>27 kg</td>
+                            <td><img src="imgs/incineroar.png" alt="Incineroar" width="150"></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td>Charizard</td>
+                            <td>Fuego y Dragón</td>
+                            <td>Ascuas</td>
+                            <td>6.7 m</td>
+                            <td>15 kg</td>
+                            <td><img src="imgs/charizard.png" alt="Charizard" width="150"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="info">
+            <h2>Información Destacada: Mewtwo</h2>
+            <figure>
+                <img src="imgs/mewtwo.png" alt="Mewtwo">
+                <figcaption>El Pokémon Legendario</figcaption>
+            </figure>
+            <p>Mewtwo es un Pokémon creado por manipulación genética. Es uno de los más poderosos...</p>
+        </section>
+
+        
+        <section class="desplegables">
+            <details>
+                <summary>Movimientos Especiales</summary>
+                <p>Psíquico, Bola Sombra y Recuperación.</p>
+            </details>
+            <details>
+                <summary>Ubicación</summary>
+                <p>Se encuentra en la Cueva Celeste después de ganar la Liga.</p>
+            </details>
+        </section>
+    </main>
+
+</body>
+</html>

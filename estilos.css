@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif; 
+    background-color: #ffffff;    
+    margin: 0;                    
+    padding: 20px;                
+}
+
+
+.encabezado {
+    list-style: none;
+    display: flex;            
+    justify-content: space-around; 
+    align-items: center;          
+    background-color: #000000;      
+    color: rgb(0, 0, 0);                
+    padding: 15px;
+    border-bottom: 5px solid rgb(228, 216, 52); 
+}
+
+nav a {
+    color: #e9cf3e;       
+    text-decoration: none; 
+    font-weight: bold;    
+    font-size: 1.2rem;    
+    margin: 0 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;      
+}
+
+header form {
+    display: inline-block; 
+    text-align: left;     
+    font-size: 14px;   
+    color: rgb(225, 228, 45); 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header form label {
+    display: block;       
+    margin-bottom: 5px;   
+    color: #e9cf3e; 
+}
+
+header form input {
+    display: block;     
+    width: 150px;  
+    border: 1px solid #ccc; 
+    padding: 3px;      
+    color: #e9cf3e;   
+}
+
+nav a:hover {
+    color: #ff0000;       
+}
+
+header form input {
+    display: block;              
+    margin-bottom: 5px;           
+}
+
+
+.grid-imagenes {
+    display: flex;
+    flex-wrap: wrap;              
+    justify-content: center;
+}
+
+.grid-imagenes figure {
+    width: 200px;               
+    margin: 15px;                
+    border: 5px solid #000000;      
+    background-color: white;
+}
+
+.grid-imagenes img {
+    width: 100px;                
+    height: auto;                
+}
+
+
+table {
+    width: 100%;                  
+    border-collapse: collapse;    
+}
+
+th, td {
+    border: 1px solid black;      
+    width: 16.66%;                
+    text-align: center;           
+    padding: 10px;             
+}
+
+thead {
+    background-color: gold;   
+}
+
+
+tbody tr:nth-child(even) {
+    background-color: #ddd;      
+}
+
+button:hover {
+    background-color: #ff0000;   
+    transition: 0.3s;            
+}
